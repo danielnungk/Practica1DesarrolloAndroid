@@ -36,7 +36,6 @@ fun CalculadoraUI() {
             .padding(10.dp),
         verticalArrangement = Arrangement.SpaceBetween
     ) {
-        // Pantalla
         Column(
             modifier = Modifier
                 .fillMaxWidth()
